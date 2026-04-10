@@ -1,0 +1,9 @@
+name: calculadora_universal
+description: Calculadora universal extensível com suporte a equações de 1º e 2º grau.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
