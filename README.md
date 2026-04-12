@@ -155,4 +155,4 @@ print(calc.calcular('combinacao', [5, 2])); // 10.0
 
 ## 📄 Licença
 
-MIT © 2024
+MIT License © 2026
